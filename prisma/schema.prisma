@@ -1,0 +1,12 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+// Add models here following AGENTS.md → "How to add a new feature".
+// This schema targets Postgres syntax even in local/test runs, since
+// PGlite (src/lib/prisma.ts) is a Postgres-compatible in-memory engine.
